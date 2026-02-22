@@ -1,16 +1,17 @@
 {
   "expo": {
-    "name": "solve-ai-app",
+    "name": "Solve AI",
     "slug": "solve-ai-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "scheme": "solve-ai",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0F0F12"
     },
     "ios": {
       "supportsTablet": true
